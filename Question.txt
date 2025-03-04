@@ -26,3 +26,4 @@ Q13. Given an integer value , convert it to a floating-point value and print bot
 Q14. WAP to calculate product of two floating-point number
 Q15. WAP to calculate perimeter of a rectangle
 Q16. WAP to calculate area of a tangle
+Q17. WAP to calculate simple intrest SI= (P*T*R)/100
