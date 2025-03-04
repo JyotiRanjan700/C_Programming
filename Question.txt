@@ -23,3 +23,4 @@ Q10. WAP to print area of circle putting its radius
 Q11. WAP to swap two number
 Q12. WAP that take two number and show all arithmetic operation(+,-,*,/,%)
 Q13. Given an integer value , convert it to a floating-point value and print both
+Q14. WAP to calculate product of two floating-point number
