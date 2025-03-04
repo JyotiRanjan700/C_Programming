@@ -22,3 +22,4 @@ Q9. WAP to define a constant for the mathemical value PI(3.141) and use it to ca
 Q10. WAP to print area of circle putting its radius
 Q11. WAP to swap two number
 Q12. WAP that take two number and show all arithmetic operation(+,-,*,/,%)
+Q13. Given an integer value , convert it to a floating-point value and print both
