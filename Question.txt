@@ -14,3 +14,4 @@ Q3.         *
       * * * *
     * * * * *
 Q4. WAP to input name of the person and respond with "Welcome {NAME} to here"
+Q5. WAP to declare 2 integer variable, assign them values,and display there values.
