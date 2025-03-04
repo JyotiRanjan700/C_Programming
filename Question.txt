@@ -19,3 +19,4 @@ Q6. WAP that declare one variable of each of the fundamental data type (int,floa
 Q7. Define variable for storing a user's first name,last name and age using appropriate naming conventions and then dispaly them.
 Q8. WAP to print the area of square by inputting its side 
 Q9. WAP to define a constant for the mathemical value PI(3.141) and use it to calculate and print the circumference of a circle with a radius intut from user.
+Q10. AP to print area of circle putting its radius
