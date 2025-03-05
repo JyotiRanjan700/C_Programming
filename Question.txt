@@ -39,3 +39,4 @@ Q25. WAP to find the minimum number of two numbers using ternary operator
 Q26. WAP to determine that determine if a number is even or odd using ternary operator
 Q27. WAP to calculate the absolute valueof a given number using ternary operator
 Q28. WAP to based on students scores, catagorize as high, moderate , low(high >80, moderate 50-80 , low<50)
+Q29. WAP to print the month of a year based on number(1-12) input by the user
