@@ -32,6 +32,7 @@ Q19. WAP to convert fahrenheit to celsius C=(F-32)*5/9
 Q20. WAP to determines that determine if a number is positive , negative or zero
 Q21. WAP to determine that determine if a number is even or odd
 Q22. WAP to find the greatest number of the three number.
+Q22_1. WAP to determine that determine if a year is leap year or not
 Q23. WAP to calculates the grade based on marks
 Q24. WAP to that catagorize a person into different age group (chlid >13 teen > 20 adult > 60 senior <60 )
 Q25. WAP to find the minimum number of two numbers using ternary operator
