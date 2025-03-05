@@ -44,3 +44,4 @@ Q30. WAP to create a simple calculate that uses a switch statement to perform  b
 Q31. WAP that print the multiplication table of a given number.
 Q32. WAP to sum all odd number from 1 to specific number N
 Q33. WAP to calculate factorial of a given number
+Q34. WAP that computes the sum of all digits of a given integer number
