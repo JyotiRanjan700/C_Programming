@@ -46,3 +46,4 @@ Q32. WAP to sum all odd number from 1 to specific number N
 Q33. WAP to calculate factorial of a given number
 Q34. WAP that computes the sum of all digits of a given integer number
 Q35. WAP to find out LCM of two given numbers
+Q36. WAP to find out GCD of two given numbers
