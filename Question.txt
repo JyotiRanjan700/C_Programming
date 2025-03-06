@@ -49,3 +49,4 @@ Q35. WAP to find out LCM of two given numbers
 Q36. WAP to find out GCD of two given numbers
 Q37. WAP to check that number is prime or not using while loop
 Q38. WAP to reverse the digit of the given number
+Q39. WAP to print the fibonacci series upto a certain number
