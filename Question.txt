@@ -51,3 +51,4 @@ Q37. WAP to check that number is prime or not using while loop
 Q38. WAP to reverse the digit of the given number
 Q39. WAP to print the fibonacci series upto a certain number
 Q40. WAP to check that number is an armstrong number
+Q41. WAP to check that number is palindrome
