@@ -53,3 +53,4 @@ Q39. WAP to print the fibonacci series upto a certain number
 Q40. WAP to check that number is an armstrong number
 Q41. WAP to check that number is palindrome
 Q42. done pattern
+Q43. WAP that prompts the user to enter a positive number. use a do-while loop to keep asking for the number until the user enter a valid positive number
