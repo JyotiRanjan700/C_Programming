@@ -62,3 +62,4 @@ Q48. WAP using continue to print only even numbers using continue for odd number
 Q49. WAP that continuosly reads integer from user and prints their squares. Use an infinite loop and break statement to exit when a special number(-1) is entered
 Q50. WAF named greet that print "Hello Wolrd!" when called
 Q51. WAF that adds that takes 4 int parameter and return the sum
+Q52. WAF square that takes an int and return its square
