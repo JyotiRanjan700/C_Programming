@@ -60,3 +60,4 @@ Q46. WAP using while to dispaly if a number is prime or not
 Q47. WAP using continue to sum all positive numbers entered by the user , skip any negative numbers
 Q48. WAP using continue to print only even numbers using continue for odd number(from 1 to that number)
 Q49. WAP that continuosly reads integer from user and prints their squares. Use an infinite loop and break statement to exit when a special number(-1) is entered
+Q50. WAF named greet that print "Hello Wolrd!" when called
