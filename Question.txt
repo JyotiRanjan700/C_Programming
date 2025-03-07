@@ -57,3 +57,4 @@ Q43. WAP that prompts the user to enter a positive number. use a do-while loop t
 Q44. WAP that calculate the sum of all numbers entered by a user untill the user enters 0,Then total sum should be displayed
 Q45. Q31 
 Q46. WAP using while to dispaly if a number is prime or not
+Q47. WAP using continue to sum all positive numbers entered by the user , skip any negative numbers
