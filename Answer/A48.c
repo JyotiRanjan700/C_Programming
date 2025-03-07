@@ -7,10 +7,11 @@ int main()
     printf("All even numbers from 1 to %d are: \n", num);
     for(int i=1; i<=num; i++)
     {
-        if(i%2 == 0)
+        if(i%2 != 0)
         {
-            printf(" %d", i);
+            continue;    
         }
+        printf(" %d", i);
     }
     return 0;
 }
