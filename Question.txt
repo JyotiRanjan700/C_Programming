@@ -64,3 +64,4 @@ Q50. WAF named greet that print "Hello Wolrd!" when called
 Q51. WAF that adds that takes 4 int parameter and return the sum
 Q52. WAF square that takes an int and return its square
 Q53. call a function print_date that print the current date.Define the function without any parameters
+Q54. Create a function max that takes two float arguments and returns the largest value
