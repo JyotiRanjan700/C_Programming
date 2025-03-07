@@ -58,3 +58,4 @@ Q44. WAP that calculate the sum of all numbers entered by a user untill the user
 Q45. Q31 
 Q46. WAP using while to dispaly if a number is prime or not
 Q47. WAP using continue to sum all positive numbers entered by the user , skip any negative numbers
+Q48. WAP using continue to print only even numbers using continue for odd number(from 1 to that number)
