@@ -68,3 +68,4 @@ Q54. Create a function max that takes two float arguments and returns the larges
 Q55. Demonstrate with a function increment that the original integer passed to it does not change after incrementing it inside the function
 Q56. Call a function get_average that takes five int numbers and return the avarage
 Q57. Call a function using recursion to dispaly the series upto a certain number
+Q58. Call a program using recursion to check if a number is a palindrome using recursion
