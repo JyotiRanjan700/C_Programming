@@ -67,3 +67,4 @@ Q53. call a function print_date that print the current date.Define the function 
 Q54. Create a function max that takes two float arguments and returns the largest value
 Q55. Demonstrate with a function increment that the original integer passed to it does not change after incrementing it inside the function
 Q56. Call a function get_average that takes five int numbers and return the avarage
+Q57. Call a function using recursion to dispaly the series upto a certain number
