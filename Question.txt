@@ -72,3 +72,4 @@ Q58. Call a program using recursion to check if a number is a palindrome using r
 Q59. WAP that declare an integer variable and a pointer on it. Assign a value and print it using pointer
 Q60. WAP to change the value of an integer variable using a pointer and the * pointer
 Q61. Declare a pointer to a char and use it to read and print a char entered by user
+Q62. Implement a void minmax(int *a,int *b,int *min,int *max)function that takes two integer pointer  a and b assigns the smaller value to min and the larger value to max using call by reference , Write a main function to test it with different values.
