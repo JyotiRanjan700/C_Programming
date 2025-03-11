@@ -74,3 +74,4 @@ Q60. WAP to change the value of an integer variable using a pointer and the * po
 Q61. Declare a pointer to a char and use it to read and print a char entered by user
 Q62. Implement a void minmax(int *a,int *b,int *min,int *max)function that takes two integer pointer  a and b assigns the smaller value to min and the larger value to max using call by reference , Write a main function to test it with different values.
 Q63. WAP that convert a large number of kilemeter to miles, using long or long long  to store the distance
+Q64. WAP to demonstrate the different in range between long and long long by calculating the factorial of 20.
