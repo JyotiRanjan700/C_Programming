@@ -71,3 +71,4 @@ Q57. Call a function using recursion to dispaly the series upto a certain number
 Q58. Call a program using recursion to check if a number is a palindrome using recursion
 Q59. WAP that declare an integer variable and a pointer on it. Assign a value and print it using pointer
 Q60. WAP to change the value of an integer variable using a pointer and the * pointer
+Q61. Declare a pointer to a char and use it to read and print a char entered by user
