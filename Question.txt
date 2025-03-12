@@ -79,3 +79,4 @@ Q65. WAP that initializes an unsigned int to its maximum possible value and an i
 Q66. WAP to find the sum  and avarage of all elements in an  array
 Q67. WAP to find number of occurrences of an elements in an array
 Q68. WAP to find the minimum an maximum element in an array
+Q69. WAP to checck if the given array is sorted
