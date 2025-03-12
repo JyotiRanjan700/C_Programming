@@ -81,3 +81,4 @@ Q67. WAP to find number of occurrences of an elements in an array
 Q68. WAP to find the minimum an maximum element in an array
 Q69. WAP to checck if the given array is sorted
 Q70. WAP to return a new array deleting a specific element
+Q71. WAP to reverse an array
