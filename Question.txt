@@ -86,3 +86,4 @@ Q72. WAP to check is the array is palindrome or not
 Q73. WA function that uses pointer arithmatic to copy an array of char into another
 Q74.WAP to merge two sorted arrays
 Q75. WAP to search an element in a 2-D array
+Q76. WAP to do sum and avarage of all elements in a 2-D array
