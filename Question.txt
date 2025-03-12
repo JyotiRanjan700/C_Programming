@@ -87,3 +87,4 @@ Q73. WA function that uses pointer arithmatic to copy an array of char into anot
 Q74.WAP to merge two sorted arrays
 Q75. WAP to search an element in a 2-D array
 Q76. WAP to do sum and avarage of all elements in a 2-D array
+Q77. WAP to find the sum of two diagonal elements.
