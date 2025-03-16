@@ -92,3 +92,4 @@ Q78. Read a line of text from the user using fgets and then print it using puts
 Q79. Use printf with format specifiers to format and print a date string (day,month,year)
 Q80. WAP to convert a input string to uppercase
 Q81. Create a simple text-based user login system that compares a stored passward string using strcmp
+Q82. Use 2-D character array to store and display a tic-tac-toe board
