@@ -93,3 +93,4 @@ Q79. Use printf with format specifiers to format and print a date string (day,mo
 Q80. WAP to convert a input string to uppercase
 Q81. Create a simple text-based user login system that compares a stored passward string using strcmp
 Q82. Use 2-D character array to store and display a tic-tac-toe board
+Q83. WAF that takes a string and reverses it in place
