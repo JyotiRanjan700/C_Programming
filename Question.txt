@@ -99,3 +99,4 @@ Q85. WAP that checks if a given string is a palindrome(the same forwards and bac
 Q86. WAP using do-while to find passward checker until a valid passward is entered
 Q87. WAP using break to read inputs from the user in a loop and break the loop if a special keyword (like "exit") us entered
 Q88. WAP where you need to score and process data for a book with attributes like title,author and price demonatrateing why a structure is suitable than separate varibles
+Q89. Initialize an array of book structures with different data for each book using designated initializers
