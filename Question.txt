@@ -101,3 +101,4 @@ Q87. WAP using break to read inputs from the user in a loop and break the loop i
 Q88. WAP where you need to score and process data for a book with attributes like title,author and price demonatrateing why a structure is suitable than separate varibles
 Q89. Initialize an array of book structures with different data for each book using designated initializers
 Q90. Define a car structure with fields for make, model, year and color
+Q91. Pass a car structure to a function that prints out a description of the car in one complete sentance
