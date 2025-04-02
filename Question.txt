@@ -104,3 +104,4 @@ Q90. Define a car structure with fields for make, model, year and color
 Q91. Pass a car structure to a function that prints out a description of the car in one complete sentance
 Q92. WAF that accepts a pointer to a student structure with fields for id, name, year, gpa and modifies its grades
 Q93. WAF where the student structure also has books they have borrowed inside, showing nested structure usage
+Q94. Create a program that dynamically allocates memory for a car structure and then free it at end of the program
