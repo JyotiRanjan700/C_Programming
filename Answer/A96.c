@@ -12,6 +12,7 @@ int main()
     if (chArr == NULL)
     {
         printf("Memory Allocation Failed.");
+        return 1;
     }
 
      // Verify memory initialization by printing ASCII values
