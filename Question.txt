@@ -106,3 +106,4 @@ Q92. WAF that accepts a pointer to a student structure with fields for id, name,
 Q93. WAF where the student structure also has books they have borrowed inside, showing nested structure usage
 Q94. Create a program that dynamically allocates memory for a car structure and then free it at end of the program
 Q95. Create a program that uses malloc to dynamically allocates an array for a specified number of float values entered by the user and then stores user entered numbers into it
+Q96. Use calloc to allocate an array for a set of char characters representing a sentance, ensuring all the memory is initialized to zero
