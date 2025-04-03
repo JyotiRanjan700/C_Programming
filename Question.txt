@@ -108,3 +108,4 @@ Q94. Create a program that dynamically allocates memory for a car structure and 
 Q95. Create a program that uses malloc to dynamically allocates an array for a specified number of float values entered by the user and then stores user entered numbers into it
 Q96. Use calloc to allocate an array for a set of char characters representing a sentance, ensuring all the memory is initialized to zero
 Q97. Allocate memory for a struct representing a point with x and y coordinates set some values and then properly deallocate the memory using free
+Q98. Create an array using calloc and fill it with random numbers, the use realloc to shrink the array  size by half and print the remaining numbers;
