@@ -110,3 +110,4 @@ Q96. Use calloc to allocate an array for a set of char characters representing a
 Q97. Allocate memory for a struct representing a point with x and y coordinates set some values and then properly deallocate the memory using free
 Q98. Create an array using calloc and fill it with random numbers, the use realloc to shrink the array  size by half and print the remaining numbers;
 Q99. Write a program that asks the user for a filename, attempts to open it and reports whether the operation was successful or not
+Q100. Create a program that reads intergers from a file and calculates their sum
