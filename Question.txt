@@ -113,3 +113,5 @@ Q99. Write a program that asks the user for a filename, attempts to open it and 
 Q100. Create a program that reads intergers from a file and calculates their sum
 Q101. Write a program that copies one text file's contents to another, stopping when it reaches EOF ofthe source file.
 Q102. Write a program  that takes user input and writes it to a file ensuring each entry is on a new line.
+Q103. Develop a program that appends user input to end of a log file each file each time it's run
+Q104. Create a program that perform both reading and writing operations on a file called data.txt
