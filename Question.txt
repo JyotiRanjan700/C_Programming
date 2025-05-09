@@ -112,3 +112,4 @@ Q98. Create an array using calloc and fill it with random numbers, the use reall
 Q99. Write a program that asks the user for a filename, attempts to open it and reports whether the operation was successful or not
 Q100. Create a program that reads intergers from a file and calculates their sum
 Q101. Write a program that copies one text file's contents to another, stopping when it reaches EOF ofthe source file.
+Q102. Write a program  that takes user input and writes it to a file ensuring each entry is on a new line.
